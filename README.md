@@ -1,7 +1,7 @@
 <h1 align="center">Lipi Labs</h1>
 
 <p align="center">
-  <b>A software studio in Pokhara, Nepal.</b><br>
+  <b>A software studio.</b><br>
   We build our own products — and we build for clients.
 </p>
 
@@ -40,6 +40,6 @@ Have a product to build, or a team that needs extra hands? Tell us what you're w
 
 📩 **info@lipilabs.cc**  
 🌐 **[lipilabs.cc](https://lipilabs.cc)**  
-📍 Pokhara, Nepal — we work remotely with clients anywhere
+📍 We work remotely with clients anywhere
 
 <sub>In-house products land here as they go public.</sub>
