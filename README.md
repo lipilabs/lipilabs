@@ -6,9 +6,10 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/lipilabs">LinkedIn</a> ·
+  <a href="https://lipilabs.cc">lipilabs.cc</a> ·
+<a href="https://www.linkedin.com/in/lipilabs">LinkedIn</a> ·
   <a href="https://www.instagram.com/lipilabs.hq/">Instagram</a> ·
-  <a href="mailto:lipilabs.hq@gmail.com">lipilabs.hq@gmail.com</a>
+  <a href="mailto:info@lipilabs.cc">info@lipilabs.cc</a>
 </p>
 
 ---
@@ -37,7 +38,8 @@ We keep the team small on purpose: fewer handoffs, less process theatre, more bu
 
 Have a product to build, or a team that needs extra hands? Tell us what you're working on.
 
-📩 **lipilabs.hq@gmail.com**  
+📩 **info@lipilabs.cc**  
+🌐 **[lipilabs.cc](https://lipilabs.cc)**  
 📍 Pokhara, Nepal — we work remotely with clients anywhere
 
 <sub>In-house products land here as they go public.</sub>
