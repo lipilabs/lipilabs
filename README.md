@@ -1,4 +1,6 @@
-<h1 align="center">Lipi Labs</h1>
+<p align="center">
+  <img src="banner.png" alt="Lipi Labs — software studio in Nepal. We build our own products, and yours." width="100%">
+</p>
 
 <p align="center">
   <b>A software studio in Nepal.</b><br>
