@@ -10,7 +10,7 @@
 <p align="center">
   <a href="https://lipilabs.cc">lipilabs.cc</a> ·
 <a href="https://www.linkedin.com/in/lipilabs">LinkedIn</a> ·
-  <a href="https://www.instagram.com/lipilabs.hq/">Instagram</a> ·
+  <a href="https://www.instagram.com/lipilabs.cc/">Instagram</a> ·
   <a href="mailto:info@lipilabs.cc">info@lipilabs.cc</a>
 </p>
 
